@@ -21,7 +21,7 @@ _... Refer to [Book](https://www.amazon.com/dp/B0948BCH24) or [Design Patterns i
 
 _... Refer to [Book](https://www.amazon.com/dp/B0948BCH24) or [Design Patterns in TypeScript website](https://sbcode.net/typescript/) to read textual content._
 
-## Factory UML Diagram
+## Factory Example1 UML Diagram
 
 ![Factory Pattern Overview](../../img/factory_concept.svg)
 
@@ -36,7 +36,7 @@ ConcreteProductB
 
 _... Refer to [Book](https://www.amazon.com/dp/B0948BCH24) or [Design Patterns in TypeScript website](https://sbcode.net/typescript/) to read textual content._
 
-## Factory Example UML Diagram
+## Factory Example2 UML Diagram
 
 ![Chair Factory](../../img/factory_example.svg)
 
